@@ -1,0 +1,20 @@
+[
+  {"id":"P01","name_ar":"صدور دجاج مشوية","cat":"protein","macros":{"p":31,"c":0,"f":3.6}},
+  {"id":"P02","name_ar":"لحم بقري صافي","cat":"protein","macros":{"p":26,"c":0,"f":15}},
+  {"id":"P03","name_ar":"سمك بلطي مشوي","cat":"protein","macros":{"p":26,"c":0,"f":2.6}},
+  {"id":"P04","name_ar":"بيض مسلوق","cat":"protein","macros":{"p":13,"c":1.1,"f":11}},
+  {"id":"P05","name_ar":"جبنة قريش","cat":"protein","macros":{"p":11,"c":3.4,"f":4.3}},
+  {"id":"P06","name_ar":"تونا معلبة بالماء","cat":"protein","macros":{"p":25,"c":0,"f":1}},
+  {"id":"P07","name_ar":"عدس مطبوخ","cat":"protein","macros":{"p":9,"c":20,"f":0.4}},
+  {"id":"C01","name_ar":"أرز أبيض مطبوخ","cat":"carb","macros":{"p":2.7,"c":28,"f":0.3}},
+  {"id":"C02","name_ar":"بطاطس مسلوقة","cat":"carb","macros":{"p":2,"c":20,"f":0.1}},
+  {"id":"C03","name_ar":"شوفان بالحليب","cat":"carb","macros":{"p":17,"c":66,"f":7}},
+  {"id":"C04","name_ar":"مكرونة مسلوقة","cat":"carb","macros":{"p":5,"c":30,"f":1.1}},
+  {"id":"C05","name_ar":"خبز أسمر (بلدي)","cat":"carb","macros":{"p":9,"c":56,"f":1.5}},
+  {"id":"C06","name_ar":"بطاطا حلوة مشوية","cat":"carb","macros":{"p":2,"c":21,"f":0.1}},
+  {"id":"F01","name_ar":"زيت زيتون","cat":"fat","macros":{"p":0,"c":0,"f":100}},
+  {"id":"F02","name_ar":"أفوكادو","cat":"fat","macros":{"p":2,"c":9,"f":15}},
+  {"id":"F03","name_ar":"لوز نيء","cat":"fat","macros":{"p":21,"c":22,"f":50}},
+  {"id":"F04","name_ar":"زبدة فول سوداني","cat":"fat","macros":{"p":25,"c":20,"f":50}},
+  {"id":"F05","name_ar":"جوز (عين جمل)","cat":"fat","macros":{"p":15,"c":14,"f":65}}
+]

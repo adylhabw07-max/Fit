@@ -1,0 +1,17 @@
+{
+  "name": "FAYOUD AI G7",
+  "short_name": "FAYOUD AI",
+  "description": "المنظومة الذكية للتحول الجسدي",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1616/1616487.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
